@@ -1,0 +1,37 @@
+# Estilo de marca
+
+## Idea
+
+Serio y profesional, de experto en entrenamiento y nutrición. **No** de culturista de competición.
+Ambiente cinematográfico: luz dramática, contraste y gimnasio real.
+
+## Colores
+
+| Uso | Color |
+|---|---|
+| Fondo principal | Negro `#0B0B0B` |
+| Acento | Rojo profundo `#D7191F` (se puede usar un rojo algo menos chillón) |
+| Detalles | Blanco, solo como acento |
+
+## Tipografías
+
+- **Anton** para títulos.
+- **Inter** para el texto.
+
+## Qué no usar
+
+- El sello "LL" ni el lema "Tu objetivo, mi compromiso": no son su marca.
+- El logo o la marca de la tienda donde trabaja.
+- Logos de otras marcas.
+
+## Imágenes
+
+- Portadas en horizontal 16:9 y versión 4:5 para móvil.
+- Sin texto dentro de la imagen salvo que se pida.
+- La cara de Luis y los "antes y después" son siempre fotos reales (las pone Gon). La IA no los inventa.
+
+## Textos
+
+- Tono cercano, directo y de experto, tuteando al lector.
+- Frases cortas, títulos con gancho y llamada a la acción (WhatsApp o "Consultar").
+- Sin dietas ni rutinas concretas, sin promesas médicas ni resultados garantizados.
