@@ -21,7 +21,8 @@ Fusión de un monograma geométrico **LL** con códigos de rendimiento deportivo
 ## Criterios
 - Mantener legibilidad en tamaños pequeños.
 - El símbolo debe funcionar sin el descriptor “PERSONAL TRAINER”.
-- No incorporar el sello LL anterior ni el lema “Tu objetivo, mi compromiso”.
+- No incorporar el sello LL anterior del anuncio de Instagram.
+- Lema: **“Tu objetivo, mi compromiso”** (lo usa Luis en Instagram; confirmado por Gon el 19/12/2026). “Compromiso” es la palabra a destacar.
 - No usar logos de terceros.
 
 ## Estado
