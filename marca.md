@@ -5,6 +5,9 @@
 Serio y profesional, de experto en entrenamiento y nutrición. **No** de culturista de competición.
 Ambiente cinematográfico: luz dramática, contraste y gimnasio real.
 
+## Lema
+"Tu objetivo, mi compromiso" (el que usa Luis en Instagram; confirmado por Gon el 19/12/2026). "Compromiso" es la palabra clave. Cierre: "Entrena. Mejora. Supera tus límites."
+
 ## Colores
 
 | Uso | Color |
@@ -20,7 +23,7 @@ Ambiente cinematográfico: luz dramática, contraste y gimnasio real.
 
 ## Qué no usar
 
-- El sello "LL" ni el lema "Tu objetivo, mi compromiso": no son su marca.
+- El sello "LL" del anuncio de Instagram: no es su marca.
 - El logo o la marca de la tienda donde trabaja.
 - Logos de otras marcas.
 

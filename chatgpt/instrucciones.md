@@ -13,7 +13,8 @@ ESTILO DE MARCA
 - Colores: negro #0B0B0B, rojo profundo #D7191F (o algo menos chillón) y blanco solo como acento.
 - Tipografías: Anton para títulos, Inter para texto.
 - Ambiente cinematográfico: luz dramática, contraste, gimnasio real.
-- No uses el sello "LL" ni el lema "Tu objetivo, mi compromiso": no son su marca.
+- No uses el sello "LL" del anuncio de Instagram: no es su marca.
+- El lema es "Tu objetivo, mi compromiso" (confirmado por Gon el 19/12/2026). Destaca la palabra "compromiso". No uses "Tu objetivo, mi método".
 
 IMÁGENES
 - Para la web: portadas, fondos de sección, imágenes de blog y podcast. Formato horizontal 16:9 para portadas, 4:5 para móvil.
