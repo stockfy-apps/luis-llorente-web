@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520">
+<rect width="1200" height="520" fill="#0B0B0B"/>
+<g transform="translate(95 85)">
+  <path d="M170 0H280L155 225H45Z" fill="#FFFFFF"/>
+  <path d="M310 85H420L295 310H185Z" fill="#D7191F"/>
+  <path d="M45 225H155L125 280H15Z" fill="#FFFFFF"/>
+  <path d="M185 310H295L265 365H155Z" fill="#D7191F"/>
+</g>
+<path d="M610 80V440" stroke="#FFFFFF" stroke-opacity=".35" stroke-width="2"/>
+<text x="690" y="220" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="66" font-weight="700" letter-spacing="3">LUIS</text>
+<text x="690" y="300" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="78" font-weight="800" letter-spacing="1">LLORENTE</text>
+<text x="695" y="365" fill="#D7191F" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" letter-spacing="8">PERSONAL TRAINER</text>
+</svg>
