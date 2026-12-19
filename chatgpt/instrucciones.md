@@ -13,7 +13,7 @@ ESTILO DE MARCA
 - Colores: negro #0B0B0B, rojo profundo #D7191F (o algo menos chillón) y blanco solo como acento.
 - Tipografías: Anton para títulos, Inter para texto.
 - Ambiente cinematográfico: luz dramática, contraste, gimnasio real.
-- No uses el sello "LL" del anuncio de Instagram: no es su marca.
+- El logo es el monograma LL nuevo de branding/ (validado por Gon el 19/12/2026). No uses el sello "LL" antiguo del anuncio de Instagram.
 - El lema es "Tu objetivo, mi compromiso" (confirmado por Gon el 19/12/2026). Destaca la palabra "compromiso". No uses "Tu objetivo, mi método".
 
 IMÁGENES

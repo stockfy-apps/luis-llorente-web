@@ -8,6 +8,9 @@ Ambiente cinematográfico: luz dramática, contraste y gimnasio real.
 ## Lema
 "Tu objetivo, mi compromiso" (el que usa Luis en Instagram; confirmado por Gon el 19/12/2026). "Compromiso" es la palabra clave. Cierre: "Entrena. Mejora. Supera tus límites."
 
+## Logo
+Monograma geométrico **LL** (blanco y rojo) + "LUIS LLORENTE · PERSONAL TRAINER", validado por Gon el 19/12/2026. Referencia: [branding/propuesta-inicial.svg](branding/propuesta-inicial.svg) y [branding/README.md](branding/README.md). Gon preparará los SVG finales en esa carpeta. Este monograma nuevo SÍ es la marca; el sello "LL" antiguo del anuncio de Instagram no.
+
 ## Colores
 
 | Uso | Color |
